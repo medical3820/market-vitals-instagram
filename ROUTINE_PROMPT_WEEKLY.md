@@ -31,4 +31,4 @@
    ```
 5. `node scripts/check_inbox.mjs inbox/$D-weekly.json` — "고칠 점"이 나오면 고쳐서 통과할 때까지 반복합니다.
 6. `git add inbox/$D-weekly.json && git commit -m "주간 뉴스 $D"` 후 `git pull -q --rebase origin main && git push origin HEAD:main`. 거부되면 한 번 더 pull --rebase 후 push. push 결과를 꼭 확인합니다.
-7. 카카오톡(PlayMCP KakaotalkChat-MemoChat)으로 200자 이내 보고: "[마켓바이탈 M/D 주간 뉴스] 해외 N·국내 N건 올림, 발행 진행 중. 결과: https://github.com/medical3820/market-vitals-instagram/actions" (실패면 이유 한 줄).
+7. 카카오톡 보고는 보내지 않습니다 (2026-11-30 원장님 요청). PlayMCP·카카오톡 도구를 쓰지 마세요.
