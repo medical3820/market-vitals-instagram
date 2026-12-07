@@ -1,0 +1,142 @@
+# 뉴스 후보 2026-12-08 (기간: 12/7 15:30 ~ 12/8 07:04 KST, 138건, 언론사 10곳)
+# 형식: 시각 | 언론사 | 제목 | 링크. 같은 사실이 두 언론사 이상에 있을 때만 뉴스로 쓴다.
+12/8 07:00 | 연합뉴스 | 한국, OECD 가입 30년 1인당 GDP 2.6배로…출산율은 절반으로 뚝 | https://www.yna.co.kr/view/AKR20261207134600003
+12/8 06:53 | 헤럴드경제 | 對EU 수출기업, 내년부터 ‘탄소국경조정세’ 부담 확 커진다 | https://biz.heraldcorp.com/article/10961786
+12/8 06:29 | 파이낸셜뉴스 | [뉴욕증시] 기술주, 사흘째 약세…합병 결렬 테슬라 10.4% 폭락 | https://www.fnnews.com/news/202612080626501529
+12/8 06:27 | 연합뉴스 | 뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10%↓ | https://www.yna.co.kr/view/AKR20261208010700072
+12/8 06:27 | 연합뉴스 | 국제유가, 혼조세 끝 1.9% 하락 마감…공급 과잉 전망 우세 | https://www.yna.co.kr/view/AKR20261208008900072
+12/8 06:25 | 연합뉴스 | "중국, 세계 제조업 30% 장악"…중국發 글로벌 경제위기 경고도 | https://www.yna.co.kr/view/AKR20261208008600071
+12/8 06:19 | 한국경제 | 비트코인 급락, 국내 거래액 2.3배↑…'김치프리미엄' 올해 최고치 | https://www.hankyung.com/article/2026120853127
+12/8 06:12 | 헤럴드경제 | 통상본부장 “美관세 25% 큰 염려 안해도 돼…이르면 이달말 미국행” | https://biz.heraldcorp.com/article/10961764
+12/8 06:10 | 머니투데이 | 한국선 '할머니 옷'이었는데..."하루에 400벌 팔려" 일본서 인기 폭발 | https://www.mt.co.kr/world/2026/12/08/2026120805375415262
+12/8 06:05 | 연합뉴스 | 비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고 | https://www.yna.co.kr/view/AKR20261207154700002
+12/8 06:05 | 연합뉴스 | [코스피·코스닥 전 거래일(7일) 주요공시] | https://www.yna.co.kr/view/AKR20261207157100008
+12/8 06:02 | 파이낸셜뉴스 | [속보][뉴욕증시] 테슬라·엔비디아 약세에 일제히 하락…'속슬' 13% 급락 | https://www.fnnews.com/news/202612080601390516
+12/8 06:00 | 한국경제 | 급등, 급등, 또 급등…외국인 꽂힌 '소보로' 뭐길래 | https://www.hankyung.com/article/2026120749601
+12/8 06:00 | 조선일보 | 코레일이 약물·음주 기관사 신고 안 하면 과태료 부과받는다 | https://www.chosun.com/economy/economy_general/2026/12/08/MVSTKM3EMZRDMNDEGNRTSNBWGM/
+12/8 06:00 | 조선일보 | 외국인 현물 팔 때 개인은 샀다… 11월 채권시장 수급 엇갈려 | https://www.chosun.com/economy/stock-finance/2026/12/08/GE3TCNJUHBRTOODGMI3TEZDFMY/
+12/8 06:00 | 조선일보 | “AI·반도체는 위험”... 국민성장펀드 4조 받은 PE업계, 메자닌 발굴 중 | https://www.chosun.com/economy/stock-finance/2026/12/08/GFRTAYZRGFTDSNJSMVQWIZTDGM/
+12/8 06:00 | 조선일보 | '잠실~화성 36분' 경기남부광역철도 최대 수혜지는…"신봉·봉담 진안·곡반정동" | https://www.chosun.com/economy/realty/investment_trends/2026/12/08/GY3DOZLCGUYWGMZYMNTDIZLCGU/
+12/8 05:52 | 파이낸셜뉴스 | [국제유가] 유조선 피격에도 사흘째 하락…브렌트유, 90달러 밑으로 | https://www.fnnews.com/news/202612080549106900
+12/8 05:51 | 매일경제 | “벌어준게 얼마인데, 일탈 한번 봐줍시다”…서학개미 순매수 1위로 | https://www.mk.co.kr/news/stock/12228363
+12/8 05:37 | 파이낸셜뉴스 | 트럼프 "민주, 셧다운 강행 땐 해외 미군 철수" | https://www.fnnews.com/news/202612080520495285
+12/8 05:37 | 연합뉴스 | "트럼프, 지난주 네타냐후 통화 요청 손사래 치며 거부" | https://www.yna.co.kr/view/AKR20261208007600079
+12/8 05:30 | 머니투데이 | "위법 아닌데" 유진·다올 M&A '이례적 저격'...자본시장委 칼 뺀 이유가 | https://www.mt.co.kr/stock/2026/12/08/2026120717580159325
+12/8 05:30 | 조선일보 | 조영무 “내년 환율 올해보다 더 크게 출렁일 수도, 주식 변동성 대비해야” | https://www.chosun.com/economy/money/2026/12/08/CE3BPIMUVZADFEDNS74FTXMEDQ/
+12/8 05:00 | 이투데이 | 국내 체류 외국인 300만 시대 눈앞⋯새 금융시장 선점 경쟁 ‘치열’ [국경 없는 금융전쟁] | https://www.etoday.co.kr/news/view/2657769
+12/8 05:00 | 이투데이 | 계좌 개설부터 카드 발급까지⋯300만 외국인 앞에 놓인 ‘금융의 벽’ [국경 없는 금융전쟁] | https://www.etoday.co.kr/news/view/2657837
+12/8 05:00 | 이투데이 | [인터뷰] “내가 겪은 불편, 직접 고쳤다”⋯토스 외국인 직원이 바꾼 금융서비스 [국경 없는 금융전쟁] | https://www.etoday.co.kr/news/view/2657893
+12/8 04:55 | 파이낸셜뉴스 | 젠슨 황 감싼 밴스…美 의회엔 수출통제 강화 촉구 | https://www.fnnews.com/news/202612080435058773
+12/8 04:46 | 연합뉴스 | 美뉴욕주 '부자 증세' 추진…연 4조원대 확보해 무상보육 | https://www.yna.co.kr/view/AKR20261208006500072
+12/8 04:40 | 파이낸셜뉴스 | 한 살배기 여아 내동댕이치고 '싱긋' 웃으며 도주…뉴욕 쇼핑몰 '묻지마 폭행' 충격 | https://www.fnnews.com/news/202612071541586111
+12/8 04:30 | 동아일보 | “공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도” | https://www.donga.com/news/Economy/article/all/20261208/135159248/2
+12/8 04:30 | 동아일보 | KDI “주52시간 도입후 제조업 매출 14%-정규직 고용 8% 감소” | https://www.donga.com/news/Economy/article/all/20261208/135159238/2
+12/8 04:30 | 동아일보 | 또 사퇴 위기 몰린 러트닉… 공화당서도 “수출통제권 박탈해야” | https://www.donga.com/news/Inter/article/all/20261208/135159193/2
+12/8 04:30 | 동아일보 | 테슬라-스페이스X 3조4000억달러 합병 협상 결렬 | https://www.donga.com/news/Economy/article/all/20261208/135159188/2
+12/8 04:30 | 동아일보 | 대전 바이오 기술 수출 6조4000억 ‘역대 최대’ | https://www.donga.com/news/Society/article/all/20261207/135158027/2
+12/8 04:30 | 동아일보 | “광주 군공항 부지, 재정투자로 개발해야” | https://www.donga.com/news/Society/article/all/20261207/135157999/2
+12/8 04:30 | 동아일보 | 호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가 | https://www.donga.com/news/Society/article/all/20261207/135157995/2
+12/8 04:23 | 연합뉴스 | "트럼프, '민주당 배신자' 스티븐스 하원의원과 백악관서 회동" | https://www.yna.co.kr/view/AKR20261208005300071
+12/8 04:22 | 연합뉴스 | 트럼프 "野, 셧다운 강행하면 아시아·유럽 미군 이동시켜야" | https://www.yna.co.kr/view/AKR20261208005500071
+12/8 04:15 | 연합뉴스 | 뉴욕지하철 중국계 이민자 피살에 美 아시아계 분노·불안 | https://www.yna.co.kr/view/AKR20261208004800072
+12/8 04:02 | 머니투데이 | 풀자마자 집값 들썩… 일몰 앞둔 토허제, 해제냐 연장이냐 | https://www.mt.co.kr/estate/2026/12/08/2026120719505179637
+12/8 04:00 | 머니투데이 | 한국경제연구원 "내년 경제성장률 3.9% 전망" | https://www.mt.co.kr/industry/2026/12/08/2026120719443290467
+12/8 03:51 | 머니투데이 | 비트코인 폭락에 "싸게 살 기회" 널뛰기...보안주는 '상한가' | https://www.mt.co.kr/stock/2026/12/08/2026120719490645354
+12/8 03:37 | 연합뉴스 | 아모데이 "중국 동참 없이 미국만 AI 개발 일시중단해선 안돼" | https://www.yna.co.kr/view/AKR20261208004400091
+12/8 02:28 | 헤럴드경제 | 전원 금속탐지기 검사에 답안지 영구 보존…공공기관 채용시험 달라진다 | https://biz.heraldcorp.com/article/10961670
+12/8 00:37 | 조선일보 | [부동산 100자 정보] 용인 동일하이빌 파크밸리 2단지 분양 | https://www.chosun.com/economy/real_estate/2026/12/08/NROCQH27TRCKTA3H2VB2RYXGM4/
+12/8 00:36 | 조선일보 | [주식 매매 상위 종목 및 환율] 2026년 12월 7일자 | https://www.chosun.com/economy/stock-finance/2026/12/08/P7LZPCMU2JGRRGYFMIDL573P5Q/
+12/8 00:36 | 조선일보 | 상장 리츠, 운용사 대주주 부동산 고가 매입 논란 | https://www.chosun.com/economy/stock-finance/2026/12/08/NNHAD3W6YFAMLJSOLTWD3PBJOY/
+12/8 00:33 | 조선일보 | 증시 하락에… 자산운용사 3분기 순익 94% 줄어 | https://www.chosun.com/economy/stock-finance/2026/12/08/PCPN2S2TMFANBNSW3IFS5P7N6Y/
+12/8 00:32 | 조선일보 | 서울 집값 95주 만에 하락… 토허제 해제론 고개 | https://www.chosun.com/economy/real_estate/2026/12/08/FNVLCWWQSJAH7BAY7YXWOPF66Q/
+12/8 00:32 | 조선일보 | 내년 성장률 3.9%, 반도체 빼면 1.6% | https://www.chosun.com/economy/industry-company/2026/12/08/ITBITQAKHJEILL4LXH4FL24PIQ/
+12/8 00:30 | 동아일보 | 한경연 “韓, 내년 3.9% 성장… 반도체 빼면 1.6%” | https://www.donga.com/news/Economy/article/all/20261207/135158140/2
+12/8 00:30 | 동아일보 | “美, ‘韓과 15% 관세 합의 지킨다’ 메시지… 301조 따른 25% 적용 큰 우려 필요 없어” | https://www.donga.com/news/Economy/article/all/20261207/135158130/2
+12/8 00:30 | 동아일보 | 완제품서 식재료-조리법까지… 수출영토 넓히는 K푸드 | https://www.donga.com/news/Economy/article/all/20261207/135158128/2
+12/8 00:08 | 한국경제 | 美 "韓, 대미투자금 76억달러 연내 추가 송금하라" | https://www.hankyung.com/article/2026120752321
+12/8 00:06 | 연합뉴스 | 뉴욕증시, AI 매도세 이어지며 혼조 출발 | https://www.yna.co.kr/view/AKR20261208000500009
+12/7 23:57 | 연합뉴스 | 트럼프가 지명한 종교자유대사 후보, 과거 "이슬람은 惡" | https://www.yna.co.kr/view/AKR20261207168200071
+12/7 22:37 | 파이낸셜뉴스 | 경기국제공항, 정부 제7차 공항개발종합계획안 첫 명시…유치 추진 청신호 | https://www.fnnews.com/news/202612072235294579
+12/7 22:26 | 한국경제 | 금값 떨어져도 실물 금괴 사들이는 세계 부자들…왜? | https://www.hankyung.com/article/202612075190i
+12/7 22:19 | 한국경제 | 테슬라·스페이스X '3.6조달러' 합병 좌절…서로가 너무 비쌌다 | https://www.hankyung.com/article/202612075187i
+12/7 22:15 | 헤럴드경제 | 관세청, 고액·상습 체납자 명단공개 | https://biz.heraldcorp.com/article/10961321
+12/7 22:12 | 연합뉴스 | EU 외교대표, 트럼프 맏사위 공개 비판 "러 시각 그대로 수용" | https://www.yna.co.kr/view/AKR20261207165100098
+12/7 22:08 | 한국경제 | 테슬라·스페이스X, '3.5조달러 합병' 무산 | https://www.hankyung.com/article/202612075179i
+12/7 22:02 | 파이낸셜뉴스 | 눈시울 붉힌 김혜경 여사 "모진 아픔 견딘 위안부 할머니들께 미안" | https://www.fnnews.com/news/202612072149028983
+12/7 21:58 | 파이낸셜뉴스 | 김혜경 여사, 위안부 피해자 영화 '여전히 찬란하게' 관람…할머니들 이름 부르며 울컥 | https://www.fnnews.com/news/202612072156375642
+12/7 21:08 | 한국경제 | [속보] 테슬라·스페이스X '3.6조달러 합병' 무산 | https://www.hankyung.com/article/202612075148i
+12/7 21:00 | 헤럴드경제 | KDI “주 52시간 상한 유지하되 유연근로 늘려야”…300인 이상 제조업 고용 8.2%↓ | https://biz.heraldcorp.com/article/10961281
+12/7 21:00 | 조선일보 | BIS “빚 많은 나라, 금리 더 올라…선진국 이자 부담 30년 만에 최대” | https://www.chosun.com/economy/economy_general/2026/12/07/CL3TWPRQ7BBRJICAPQF7WAVKHE/
+12/7 20:54 | 머니투데이 | 숙소 무단침입해 키링에 GPS 설치…SM, 외국인 사생팬 2명 고소 | https://www.mt.co.kr/entertainment/2026/12/07/2026120720412855555
+12/7 20:53 | 머니투데이 | EU, 중국 겨냥 '무역 킬 스위치' 도입 논의 | https://www.mt.co.kr/world/2026/12/07/2026120720053290431
+12/7 20:34 | 머니투데이 | "미국에서도 오퍼 받았다" ERA 4.24 외인 반전 인기, LG는 '왜' 톨허스트에 120만 달러 재계약 안겼나 | https://www.mt.co.kr/sports/2026/12/07/2026120715212187205
+12/7 20:06 | 헤럴드경제 | 사라고 할 땐 언제고…‘부자아빠’마저 “비트코인 전부 팔았다” | https://biz.heraldcorp.com/article/10961105
+12/7 19:46 | 한국경제 | 아시아증시 낮시간 파고든 월가…美23시간 거래의 파장 | https://www.hankyung.com/article/202612075075i
+12/7 19:38 | 연합뉴스 | '천지닝 낙마' 중국 상하이 당서기에 장궈칭 부총리 | https://www.yna.co.kr/view/AKR20261207159300089
+12/7 19:12 | 파이낸셜뉴스 | 中, 美 지하철 중국인 폭행치사 사건에 엄중 처벌 촉구 | https://www.fnnews.com/news/202612071903108167
+12/7 18:33 | 연합뉴스 | "중국 CXMT, 지난달 HBM3E 양산 시작…초기 수율 40%" | https://www.yna.co.kr/view/AKR20261207154500089
+12/7 18:17 | 한국경제 | 직원 17명 도금업체, 해외 수출 100억 | https://www.hankyung.com/article/2026120749471
+12/7 18:13 | 한국경제 | 올해 관세 체납자 258명…78%가 100억 이상 미납 | https://www.hankyung.com/article/2026120748861
+12/7 18:10 | 한국경제 | "美증시, 이익 급증에 적정 주가 가늠 어려워" | https://www.hankyung.com/article/2026120749641
+12/7 18:08 | 한국경제 | 한경협 "내년 성장률 3.9%, 반도체 빼면 1.6%에 그쳐" | https://www.hankyung.com/article/2026120749281
+12/7 18:08 | 조선일보 | 달러 대비 원화 환율 1314.4원… 2년 2개월 만에 최저 | https://www.chosun.com/economy/stock-finance/2026/12/07/MPKIXO5KEZFTDBYKQ6SNV7EMOY/
+12/7 18:08 | 한국경제 | 금값 반등…"가상자산 못 믿겠다" | https://www.hankyung.com/article/2026120749621
+12/7 18:03 | 한국경제 | 삼전-마이크론 실시간 저울질…코스피, 美악재 선반영 줄어들 듯 | https://www.hankyung.com/article/2026120749141
+12/7 18:03 | 한국경제 | 나스닥 담은 ETF 132조…투자 셈법 바뀐다 | https://www.hankyung.com/article/2026120749151
+12/7 18:02 | 한국경제 | 中, 내년 경제정책 최우선에 내수·고용…증시 떠받치고 부동산 침체 막는다 | https://www.hankyung.com/article/202612074923i
+12/7 18:02 | 한국경제 | "한 번 뚫리면 재앙"…반도체·철강·석화 긴장 | https://www.hankyung.com/article/2026120749081
+12/7 17:53 | 한국경제 | 나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다 | https://www.hankyung.com/article/2026120748961
+12/7 17:49 | 한국경제 | 1년 만에 국민소득 5만달러 넘지만…체감경기는 '싸늘' | https://www.hankyung.com/article/2026120749291
+12/7 17:49 | 한국경제 | 4만달러도 체감 못하는데, 국민소득 5만달러? | https://www.hankyung.com/article/2026120748991
+12/7 17:45 | 서울경제 | “주 52시간에 제조업 고용 8.2% 감소”…KDI도 경고 | https://www.sedaily.com/article/20123774
+12/7 17:41 | 매일경제 | 공장까지 멈춰세운 해킹에 코스닥 보안株 8개 상한가 | https://www.mk.co.kr/news/stock/12228125
+12/7 17:41 | 매일경제 | 나스닥, 최근 5년간 '산타 노쇼' | https://www.mk.co.kr/news/stock/12228126
+12/7 17:41 | 매일경제 | FOMC·브로드컴 실적, 반도체 주가 가른다 | https://www.mk.co.kr/news/stock/12228123
+12/7 17:40 | 연합뉴스 | 트럼프, 뉴욕지하철 폭행에 숨진 중국인 유족에 비자 발급하기로 | https://www.yna.co.kr/view/AKR20261207147000009
+12/7 17:36 | 매일경제 | 증시 얼어붙자 자산운용사 순익 94% 급감 | https://www.mk.co.kr/news/stock/12228105
+12/7 17:33 | 조선일보 | 케데헌·T1 굿즈로 해외 공략… 비마이프렌즈, 수출 837만달러로 10배 성장 | https://www.chosun.com/economy/tech_it/2026/12/07/MVRDKZLBMRSDOOBWHFSTGOJZGU/
+12/7 17:33 | 조선일보 | 李, 인천공항 내 ‘관광 홍보관’ 방문... “외국인 관광객과 소통” | https://www.chosun.com/economy/economy_general/2026/12/07/GFQWEMLFHAZTSZJSMFRDKNBTGA/
+12/7 17:24 | 한국경제 | '양자 해킹' 공포에 15년 잠자던 비트코인 1350개 대거 피난 | https://www.hankyung.com/article/2026120747767
+12/7 17:23 | 연합뉴스 | 이스라엘 '아이젠코트 시대' 눈앞…중동 전쟁 판도 바뀔까 | https://www.yna.co.kr/view/AKR20261207123600079
+12/7 17:16 | 조선일보 | 엔켐 美 자회사, 나스닥 상장사 합병 일정 못 지켜… “계약 해제 여부는 미확정” | https://www.chosun.com/economy/stock-finance/2026/12/07/GAZGEOBTMU3TCNRWG4ZTKNRWGE/
+12/7 17:14 | 연합뉴스 | 트럼프 압박·증시 불안에도…"연준 연속 금리인상" 전망 제기 | https://www.yna.co.kr/view/AKR20261207143300009
+12/7 17:09 | 한국경제 | 나스닥 담은 국내 ETF 132조…'23시간 거래'에 투자 셈법 바뀐다 | https://www.hankyung.com/article/202612074414i
+12/7 17:07 | 조선일보 | 중동 최대 AI 기업 G42가 본 미래… 펑샤오 CEO “지금 AI 개발 멈춰도 데이터센터 부족” | https://www.chosun.com/economy/tech_it/2026/12/07/GNSTOOBZME3WIYLBMZSWCNRYMI/
+12/7 17:00 | 조선일보 | 정부, 공공기관 응시자 전원에 금속탐지·이상성적 분석 | https://www.chosun.com/economy/economy_general/2026/12/07/G4YDMOLDGE3GIZRXMU4TMZBTGM/
+12/7 17:00 | 연합뉴스 | 공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지 | https://www.yna.co.kr/view/AKR20261207128700002
+12/7 16:59 | 조선일보 | ‘AI 3강’ 목표에도… 세계적 AI 학회 논문 50위권에 韓 기관 2곳뿐 | https://www.chosun.com/economy/science/2026/12/07/MIYWIZTDHEYDIYJVMVQTSOJRMU/
+12/7 16:56 | 연합뉴스 | 증시 지지부진에 국고채 금리 일제히↓…3년물 연 3.704%(종합) | https://www.yna.co.kr/view/AKR20261207137151008
+12/7 16:48 | 연합뉴스 | 대만, 첨단 반도체 수출통제 확대 추진…美 대중국 규제 공조 | https://www.yna.co.kr/view/AKR20261207118400009
+12/7 16:47 | 연합뉴스 | 중국 '공동부유' 시험대…300만 가족기업 세대교체 임박 | https://www.yna.co.kr/view/AKR20261207138500009
+12/7 16:42 | 연합뉴스 | 국고채 금리 일제히 하락…3년물 연 3.704% | https://www.yna.co.kr/view/AKR20261207137100008
+12/7 16:40 | 연합뉴스 | [표] 코스피 지수선물·옵션 시세표(7일)-3 | https://www.yna.co.kr/view/AKR20261207135000008
+12/7 16:40 | 연합뉴스 | [표] 코스피 지수선물·옵션 시세표(7일)-2 | https://www.yna.co.kr/view/AKR20261207134900008
+12/7 16:40 | 연합뉴스 | [표] 코스피 지수선물·옵션 시세표(7일)-1 | https://www.yna.co.kr/view/AKR20261207135100008
+12/7 16:37 | 연합뉴스 | 中 "내년 내수확대·고용안정에 중점"…중앙정치국 회의 | https://www.yna.co.kr/view/AKR20261207130900083
+12/7 16:35 | 헤럴드경제 | 공공·민간 ‘출산 후 격차’ 이렇게 컸다…고용불이익 2.2배 | https://biz.heraldcorp.com/article/10960664
+12/7 16:22 | 서울경제 | 환율 종가 1320원마저 뚫렸다…바클레이즈 “내년 말 1230원” [김혜란의 FX] | https://www.sedaily.com/article/20123699
+12/7 16:18 | 조선일보 | 통상본부장 “美 25% 관세 가능성 크게 우려 안 해” | https://www.chosun.com/economy/economy_general/2026/12/07/NX6ERNHRYNHTPIQOLSTUSSJ6MI/
+12/7 16:14 | 연합뉴스 | 코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합) | https://www.yna.co.kr/view/AKR20261207119351008
+12/7 16:11 | 한국경제 | [마감시황] 외인·기관·개미 '모두 팔자'에…코스피 결국 '음봉 마감' | https://www.hankyung.com/article/202612074470i
+12/7 16:11 | 매일경제 | 코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락 | https://www.mk.co.kr/news/stock/12227880
+12/7 16:08 | 한국경제 | "반도체로 번 달러 쏟아진다"…내년말 환율 1230원 전망 | https://www.hankyung.com/article/2026120744187
+12/7 16:04 | 연합뉴스 | 원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저 | https://www.yna.co.kr/view/AKR20261207127400002
+12/7 16:00 | 연합뉴스 | 통상본부장 "미국 관세 15%가 핵심…25% 큰 염려 안해도 돼" | https://www.yna.co.kr/view/AKR20261207108000003
+12/7 15:58 | 한국경제 | 트럼프 입 열 때마다 '롤러코스터'…남북경협주 위험한 급등락 | https://www.hankyung.com/article/202612074471i
+12/7 15:58 | 한국경제 | 美 나스닥 첫 야간 거래서 낙폭 줄인 엔비디아, 알파벳…코스피도 급락 대신 '약보합' | https://www.hankyung.com/article/202612074116i
+12/7 15:57 | 연합뉴스 | 국제유가, 호르무즈 유조선 피습 뒤 상승 전환 | https://www.yna.co.kr/view/AKR20261207116100009
+12/7 15:48 | 한국경제 | "美 금리 올려도 코스피 5500 간다"…산타랠리 기대감 솔솔 | https://www.hankyung.com/article/2026120744157
+12/7 15:48 | 연합뉴스 | 대만 증시 5% 급락…엔비디아발 반도체 공급망 불안 확산 | https://www.yna.co.kr/view/AKR20261207119000089
+12/7 15:47 | 한국경제 | 반등하나 싶더니 곤두박질…'롤러코스터' 탄 코스피 어디로 | https://www.hankyung.com/article/2026120744376
+12/7 15:46 | 연합뉴스 | [표] 코스닥 외국인 순매수도 상위종목(7일) | https://www.yna.co.kr/view/AKR20261207123300008
+12/7 15:45 | 연합뉴스 | [표] 거래소 외국인 순매수도 상위종목(7일) | https://www.yna.co.kr/view/AKR20261207123000008
+12/7 15:45 | 연합뉴스 | [표] 거래소 기관 순매수도 상위종목(7일) | https://www.yna.co.kr/view/AKR20261207122900008
+12/7 15:45 | 연합뉴스 | [표] 코스닥 기관 순매수도 상위종목(7일) | https://www.yna.co.kr/view/AKR20261207122800008
+12/7 15:35 | 연합뉴스 | 코스피, 0.3% 하락 5,200대 마감…코스닥도 내려 | https://www.yna.co.kr/view/AKR20261207119300008
+12/7 15:34 | 연합뉴스 | [외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가) | https://www.yna.co.kr/view/AKR20261207117700002
+12/7 15:33 | 연합뉴스 | [코스닥] 4.12p(0.58%) 내린 707.27(장종료) | https://www.yna.co.kr/view/AKR20261207118900008
+12/7 15:33 | 연합뉴스 | [코스피] 17.61p(0.34%) 내린 5,223.94(장종료) | https://www.yna.co.kr/view/AKR20261207118600008
+12/7 15:31 | 한국경제 | '더 떨어진다' 달러 하락에 베팅…하루아침에 날벼락 맞았다 | https://www.hankyung.com/article/2026120743697
+12/7 15:30 | 연합뉴스 | [IPO챗] 데스틴파워, 코스닥 상장 추진…"美 데이터센터 공급 확대" | https://www.yna.co.kr/view/AKR20261207117300008
+
+# 발표된 해외 지표 (0건) — 형식: 발표 시각 | 지역 | 지표 | 예상 | 이전. 실제 값은 기사 두 곳에서 같은 값일 때만 results 에 씁니다.
