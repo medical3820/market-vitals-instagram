@@ -5,8 +5,9 @@ name: 1분 경제 공부 발행
 # 수동 실행은 기본이 '만들어 보기'다. 실제로 올리려면 publish 를 true 로.
 
 on:
-  schedule:
-    - cron: "0 3 * * 2,4"   # 화·목 12:00 KST
+  # 2026-12-15 마켓바이탈 운영 중단(원장님 요청) — 다시 켜려면 아래 두 줄의 # 을 지운다
+  # schedule:
+  #   - cron: "0 3 * * 2,4"   # 화·목 12:00 KST
   workflow_dispatch:
     inputs:
       index:

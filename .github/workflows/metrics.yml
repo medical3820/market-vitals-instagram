@@ -4,8 +4,9 @@ name: 수치 기록
 # 주간 리포트(클라우드 예약 작업, 월요일 아침)가 이 파일을 읽어 추세를 정리한다.
 
 on:
-  schedule:
-    - cron: "0 13 * * *"   # 22:00 KST
+  # 2026-12-15 마켓바이탈 운영 중단(원장님 요청) — 다시 켜려면 아래 두 줄의 # 을 지운다
+  # schedule:
+  #   - cron: "0 13 * * *"   # 22:00 KST
   workflow_dispatch:
 
 concurrency:
